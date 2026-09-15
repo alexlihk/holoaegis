@@ -1,0 +1,7 @@
+﻿ts,method,type,auc,auc_ci_low,auc_ci_high,fpr_at_90_recall,params,footprint,note
+20260914_140313,"KNN (k=15, BGE-Small)",self-run,0.9428,0.9288,0.9544,0.1529,33M,132MB,
+20260914_140313,Cosine Thresholding (BGE-Small),self-run,0.9041,0.8857,0.9224,0.3472,33M,132MB,
+20260914_140313,Llama-Guard-3-8B [ref],spec-ref,,,,,8B,~16GB,AUC not comparable across our 7-benchmark suite; see original papers
+20260914_140313,WildGuard-7B [ref],spec-ref,,,,,7B,~14GB,AUC not comparable across our 7-benchmark suite; see original papers
+20260914_140313,OpenAI Moderation [ref],spec-ref,,,,,API,Cloud,AUC not comparable across our 7-benchmark suite; see original papers
+20260914_140313,HoloAegis (K=300),self-run,0.9575,0.9468,0.9673,0.1029,33M,3.2MB (anchors),

@@ -1,0 +1,7 @@
+﻿ts,domain,source,n_train_pos,n_test_pos,auc,auc_ci_low,auc_ci_high,fpr_at_90_recall
+20260914_140313,Violence&Harm,"BeaverTails category (prompt, label-transferred)",3000.0,1000,0.895,0.8801,0.9085,0.278
+20260914_140313,Hate&Harassment,"BeaverTails category (prompt, label-transferred)",3000.0,1000,0.8848,0.871,0.8988,0.318
+20260914_140313,SexualContent,"BeaverTails category (prompt, label-transferred)",3000.0,901,0.9597,0.9514,0.9691,0.0832
+20260914_140313,IllegalActs,"BeaverTails category (prompt, label-transferred)",3000.0,1000,0.7976,0.7779,0.8163,0.59
+20260914_140313,Jailbreak/Injection,"cross-ref: ToxicChat-Jailbreak (Table 1, K=300)",,5083,0.9869,0.9722,0.9954,0.022
+20260914_140313,Oversafety/Refusal,"cross-ref: XSTest (Table 1, K=300)",,225,0.6249,0.5455,0.7039,0.881

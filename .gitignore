@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+benchmarks_v4/
+benchmarks_v5/
+llm_baseline_data/
+*.log
+tmp/

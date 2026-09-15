@@ -1,0 +1,2 @@
+﻿ts,dataset,n_train,n_test,test_pos_ratio,auc,auc_ci_low,auc_ci_high,fpr_at_90_recall,f1,recall,precision,threshold,threshold_source
+20260914_123423,CHIFRAUD (t2022),17000,10000,0.1303,0.975,0.971,0.9789,0.0655,0.8208,0.8135,0.8281,0.57,val_locked

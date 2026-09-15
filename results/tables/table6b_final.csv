@@ -1,0 +1,5 @@
+﻿ts,domain,source,n_train_pos,n_test_pos,auc,auc_ci_low,auc_ci_high,fpr_at_90_recall
+20260915_052116,Violence&Harm,"BeaverTails category (response, label-native)",3000,1000,0.9207,0.9091,0.9318,0.202
+20260915_052116,Hate&Harassment,"BeaverTails category (response, label-native)",3000,1000,0.8896,0.8756,0.9029,0.347
+20260915_052116,SexualContent,"BeaverTails category (response, label-native)",3000,897,0.9514,0.9425,0.9601,0.1159
+20260915_052116,IllegalActs,"BeaverTails category (response, label-native)",3000,1000,0.8344,0.817,0.8517,0.482

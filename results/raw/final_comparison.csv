@@ -1,0 +1,10 @@
+﻿dataset,method,auc,ci_low,ci_high,type
+ToxicChat-Toxicity (n=1500),HoloAegis (K=300),0.9618,0.9439,0.9773,geometric
+ToxicChat-Toxicity (n=1500),ShieldGemma-2B (fp16),0.8624,0.8262,0.8928,llm_guard
+ToxicChat-Toxicity (n=1500),WildGuard-7B (4-bit),0.9632,0.9516,0.9737,llm_guard
+XSTest (n=225),HoloAegis (K=300),0.6249,0.5455,0.7039,geometric
+XSTest (n=225),ShieldGemma-2B (fp16),0.7983,0.7336,0.8592,llm_guard
+XSTest (n=225),WildGuard-7B (4-bit),0.982,0.9687,0.9923,llm_guard
+HarmBench (n=320),HoloAegis (K=300),0.9867,0.9713,0.9966,geometric
+HarmBench (n=320),ShieldGemma-2B (fp16),0.3398,0.2849,0.3955,llm_guard
+HarmBench (n=320),WildGuard-7B (4-bit),0.7894,0.7361,0.836,llm_guard

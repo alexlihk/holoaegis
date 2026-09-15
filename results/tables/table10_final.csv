@@ -1,0 +1,2 @@
+﻿ts,model_mb,anchors_total_mb,single_anchor_set_mb,operator_lat_ms,encode_single_ms,e2e_single_ms,throughput_per_item_ms,cold_start_s,device,note
+20260914_123423,127.3,9.84,0.879,0.147,10.42,10.56,0.44,2.12,cuda,operator=純幾何算子; encode=單條編碼; e2e=encode+operator
